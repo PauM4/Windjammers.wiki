@@ -11,17 +11,17 @@ _PIOJO GAMES logo_
 
 # Team members
 
-_**Management**: _
-* 
+_**Management**: sdf_
+* sdf
 
-_**Art/Design**: _
-* 
+_**Art/Design**: sdf_
+* sdf
 
-_**Code**: _
-* 
+_**Code**: sdf_
+* dsf
 
-_**Q&A**: _
-* 
+_**Q&A**: sdf_
+* sdf
 
 # Index of sections
 
