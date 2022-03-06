@@ -11,17 +11,17 @@ _PIOJO GAMES logo_
 
 # Team members
 
-_**Management**: sdf_
-* sdf
+_**Management**: Pau Argiz
+* **GitHub**: [PauM4](https://github.com/PauM4)
 
-_**Art/Design**: sdf_
-* sdf
+_**Art/Design**: Oriol Martín and Joel Romero
+* **GitHub**: 
 
-_**Code**: sdf_
-* dsf
+_**Code**: Iván Bermúdez
+* **GitHub**: 
 
-_**Q&A**: sdf_
-* sdf
+_**Q&A**: Arnau González
+* **GitHub**: 
 
 # Index of sections
 
