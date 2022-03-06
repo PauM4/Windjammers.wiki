@@ -11,16 +11,16 @@ _PIOJO GAMES logo_
 
 # Team members
 
-_**Management**: Pau Argiz
+_**Management**: Pau Argiz_
 * **GitHub**: [PauM4](https://github.com/PauM4)
 
-_**Art/Design**: Oriol Martín and Joel Romero
+_**Art/Design**: Oriol Martín and Joel Romero_
 * **GitHub**: 
 
-_**Code**: Iván Bermúdez
+_**Code**: Iván Bermúdez_
 * **GitHub**: 
 
-_**Q&A**: Arnau González
+_**Q&A**: Arnau González_
 * **GitHub**: 
 
 # Index of sections
