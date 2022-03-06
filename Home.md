@@ -41,5 +41,5 @@ _**Q&A**: Arnau González_
 * [3. Art](https://github.com/PauM4/Windjammers/wiki/3.-Art)
 * [4. Audio](https://github.com/PauM4/Windjammers/wiki/4.-Audio)
 * [5. UI](https://github.com/PauM4/Windjammers/wiki/5.-UI)
-* [6. External links](https://github.com/PauM4/Windjammers/wiki/6.-External-links)
-* [7. Tutorial Sprites: How we did it?](https://github.com/PauM4/Windjammers/wiki/7.-Tutorial-Sprites:-How-we-did-it%3F)
+* [6. Tutorial Sprites: How we did it?](https://github.com/PauM4/Windjammers/wiki/6.-Tutorial-Sprites:-How-we-did-it%3F)
+* [7. External links](https://github.com/PauM4/Windjammers/wiki/7.-External-links)
