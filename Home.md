@@ -8,6 +8,11 @@ _PIOJO GAMES logo_
 
 # Windjammers
 
+![](https://github.com/PauM4/Windjammers/blob/main/Wiki%20assets/Home/2.jpg)
+
+Windjammers is a 1vs1 sport game arcade, where different styles of sports are mixed (frisbee, volleyball and handball). Mainly, the sport that was based on this game was frisbee. The player has the function of using his character to throw the frisbee towards the opposite field and make the frisbee contact with the ground or pass out of the opposite side.
+
+![](https://github.com/PauM4/Windjammers/blob/main/Wiki%20assets/Home/1.png)
 
 # Team members
 
