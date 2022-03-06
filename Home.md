@@ -31,10 +31,10 @@ _**Art**: Oriol Martín_
 * **GitHub**: 
 
 _**Code**: Iván Bermúdez_
-* **GitHub**: ![IvanBSupc](http://github.com/IvanBSupc)
+* **GitHub**: [IvanBSupc](http://github.com/IvanBSupc)
 
 _**Q&A**: Arnau González_
-* **GitHub**: ![arinWald](https://github.com/arinWald)
+* **GitHub**: [arinWald](https://github.com/arinWald)
 
 # Index of sections
 
