@@ -14,7 +14,10 @@ _PIOJO GAMES logo_
 _**Management**: Pau Argiz_
 * **GitHub**: [PauM4](https://github.com/PauM4)
 
-_**Art/Design**: Oriol Martín and Joel Romero_
+_**Design**: Joel Romero_
+* **GitHub**:
+
+_**Art**: Oriol Martín_
 * **GitHub**: 
 
 _**Code**: Iván Bermúdez_
