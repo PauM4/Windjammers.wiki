@@ -15,7 +15,7 @@ Windjammers is a 1vs1 sport game arcade, where different styles of sports are mi
 
 ![](https://github.com/PauM4/Windjammers/blob/main/Wiki%20assets/Home/1.png)
 
-_For this project we divided the work to do with the group Atlas Studio who did the same videogame. They did some sprites/audios and we did the rest of them. Then we share what we did between the two groups. Also, checkout his GitHub too!: [Atlas Studio](https://github.com/xaita/Atlas-Studio)_
+_For this project we divided the work to do with the group Atlas Studio who did the same videogame. They did/search for some sprites/audios and us the rest of them. Then we share what we find between the two groups. Also, checkout his GitHub too!: [Atlas Studio](https://github.com/xaita/Atlas-Studio)_
 
 # Team members
 
