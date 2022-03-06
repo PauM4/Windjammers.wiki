@@ -25,10 +25,10 @@ _**Management**: Pau Argiz_
 * **GitHub**: [PauM4](https://github.com/PauM4)
 
 _**Design**: Joel Romero_
-* **GitHub**:
+* **GitHub**: [Joeltecke25](https://github.com/Joeltecke25)
 
 _**Art**: Oriol Martín_
-* **GitHub**: 
+* **GitHub**: [Urii98](https://github.com/Urii98)
 
 _**Code**: Iván Bermúdez_
 * **GitHub**: [IvanBSupc](http://github.com/IvanBSupc)
