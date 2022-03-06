@@ -5,7 +5,7 @@ _PIOJO GAMES logo_
 
 # Team photo
 
-![](https://github.com/PauM4/Windjammers/blob/main/Wiki%20assets/Home/grupo.jfif)
+![](https://github.com/PauM4/Windjammers/blob/main/Wiki%20assets/Home/collage.png)
 
 # Windjammers
 
