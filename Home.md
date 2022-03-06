@@ -11,6 +11,10 @@ _PIOJO GAMES logo_
 
 # Team members
 
+_**Management**: _
+_**Art/Design**: _
+_**Code**: _
+_**Q&A**: _
 
 # Index of sections
 
