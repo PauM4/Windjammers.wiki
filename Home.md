@@ -19,20 +19,20 @@ _For this project we divided the work to do with the group Atlas Studio who did 
 
 # Team members
 
-_**Management**: Pau Argiz_
+**Pau Argiz**: Management, Gameplay Programmer, Q&A
 * **GitHub**: [PauM4](https://github.com/PauM4)
 
-_**Design**: Joel Romero_
+**Arnau González**: UI, Audio Programmer, Game Designer
+* **GitHub**: [arinWald](https://github.com/arinWald)
+
+**Joel Romero**: Art, Audio
 * **GitHub**: [Joeltecke25](https://github.com/Joeltecke25)
 
-_**Art**: Oriol Martín_
+**Oriol Martín**: Gameplay Programmer, Q&A
 * **GitHub**: [Urii98](https://github.com/Urii98)
 
-_**Code**: Iván Bermúdez_
+**Iván Bermúdez**: Art, Animations, Research/Documentation
 * **GitHub**: [IvanBSupc](http://github.com/IvanBSupc)
-
-_**Q&A**: Arnau González_
-* **GitHub**: [arinWald](https://github.com/arinWald)
 
 # Index of sections
 
